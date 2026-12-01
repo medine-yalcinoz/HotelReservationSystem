@@ -6,8 +6,6 @@ using System.Web;
 
 namespace HotelReservationSystem.Models
 {
-    public class Reservation
-    {
         public class Reservation
         {
             public int Id { get; set; }
@@ -39,5 +37,4 @@ namespace HotelReservationSystem.Models
             public virtual Room Room { get; set; }
             public virtual Customer Customer { get; set; }
         }
-    }
 }
