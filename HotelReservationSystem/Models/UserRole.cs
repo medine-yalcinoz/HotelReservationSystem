@@ -8,8 +8,7 @@ namespace HotelReservationSystem.Models
 {
     public enum UserRole
     {
-        Admin,
-        User
-
+       User = 0,
+       Admin = 1
     }
 }
