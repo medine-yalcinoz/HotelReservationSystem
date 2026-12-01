@@ -32,5 +32,5 @@ namespace HotelReservationSystem.Models
         [Display(Name = "Is Available")]
         public bool IsAvailable { get; set; } = true;
     }
-}
+
 }
