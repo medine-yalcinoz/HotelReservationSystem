@@ -1,0 +1,60 @@
+﻿@{
+    ViewBag.Title = "My Profile";
+}
+
+<main>
+    <div class="container py-4">
+        <h2 class="profile-title">My Profile</h2>
+        <p class="profile-description">You can view your personal information here.</p>
+    </div>
+
+    <div class="profile-card">
+
+        <div class="profile-heading">
+            <h4>Personal Information</h4>
+            <p>Customer Account Information</p>
+        </div>
+
+        <div class="row">
+
+            <div class="col-md-6 mb-3">
+                <label class="form-label">Full Name</label>
+                <input type="text" class="form-control"
+                       value="Sample Customer" readonly>
+            </div>
+
+            <div class="col-md-6 mb-3">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control"
+                       value="customer@example.com" readonly>
+            </div>
+
+            <div class="col-md-6 mb-3">
+                <label class="form-label">Phone Number</label>
+                <input type="tel" class="form-control"
+                       value="05XX XXX XX XX" readonly>
+            </div>
+
+            <div class="col-md-6 mb-3">
+                <label class="form-label">Username</label>
+                <input type="text" class="form-control"
+                       value="sample_user" readonly>
+            </div>
+
+            <div class="col-12 mb-3">
+                <label class="form-label">Address</label>
+                <textarea class="form-control" rows="3"
+                          readonly>Sample address information</textarea>
+            </div>
+
+        </div>
+
+        <button type="button" class="btn btn-warning">
+            Edit My Information
+        </button>
+        <a href="/Customer/Index" class="btn btn-outline-dark">
+            Back to Dashboard
+        </a>
+
+    </div>
+</main>

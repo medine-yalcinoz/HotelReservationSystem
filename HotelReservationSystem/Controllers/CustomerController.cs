@@ -13,5 +13,20 @@ namespace HotelReservationSystem.Controllers
         {
             return View();
         }
+
+        public ActionResult Reservations()
+        {
+            return View();
+        }
+
+        public ActionResult CreateReservation()
+        {
+            return View();
+        }
+
+        public ActionResult Profile()
+        {
+            return View();
+        }
     }
 }
