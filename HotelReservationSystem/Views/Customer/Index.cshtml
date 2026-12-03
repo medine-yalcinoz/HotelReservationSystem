@@ -1,0 +1,54 @@
+﻿@{
+    ViewBag.Title = "Customer Dashboard";
+}
+
+<main>
+    <div class="container-fluid py-4">
+        <div class="row">
+
+            <!--SOL MENU-->
+            <aside class="col-12 col-md-3">
+                <div class="dashboard-sidebar">
+                    <h3>Bosphorus Grand</h3>
+                    <p>Customer Dashboard</p>
+
+                    <ul>
+                        <li><a href="/Customer/Index">Dashboard</a></li>
+                        <li><a href="/Customer/CreateReservation">Make a Reservation</a></li>
+                        <li><a href="/Customer/Reservations">My Reservations</a></li>
+                        <li><a href="/Customer/Profile">My Profile</a></li>
+                        <li><a href="/Home/Index">Back to Home</a></li>
+                    </ul>
+                </div>
+            </aside>
+
+            <!--SAĞ İÇERİK-->
+            <section class="col-12 col-md-9">
+                <div class="dashboard-content">
+                    <h2>Welcome!</h2>
+                    <p>Manage your reservations easily from here.</p>
+
+                    <div class="col-12 col-md-6 mb-3">
+                        <div class="dashboard-card">
+                            <h5>Total Reservations</h5>
+                            <h2>3</h2>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 mb-3">
+                        <div class="dashboard-card">
+                            <h5>Active Reservations</h5>
+                            <h2>1</h2>
+                        </div>
+                    </div>
+
+                    <div class="quick-actions mt-4">
+                        <h4>Quick Actions</h4>
+                        <a hreef="#" class="btn btn-warning">Create a New Reservation</a>
+                        <a hreef="#" class="btn btn-outline-dark">View My Reservations</a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+</main>

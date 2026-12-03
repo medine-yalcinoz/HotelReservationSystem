@@ -1,0 +1,55 @@
+﻿@{
+    ViewBag.Title = "My Reservations";
+}
+
+<main>
+    <div class="container py-4">
+        <h2 class="reservation-title">My Reservations</h2>
+        <p class="reservation-description">You can track your reservations here.</p>
+        <a href="/Customer/CreateReservation" class="btn btn-warning mb-3">
+            Create a New Reservation
+        </a>
+
+        <div class="table-responsive">
+            <table class="table table-hover reservation-table">
+                <thead>
+                    <tr>
+                        <th>Reservation ID</th>
+                        <th>Room</th>
+                        <th>Check-in Date</th>
+                        <th>Check-out Date</th>
+                        <th>Total Price</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>RZV001</td>
+                        <td>Deluxe Sea View Room</td>
+                        <td>10.12.2026</td>
+                        <td>15.12.2026</td>
+                        <td>15,000 TL</td>
+                        <td><span class="status-approved">Confirmed</span></td>
+                        <td>
+                            <a href="#" class="btn btn-outline-dark btn-sm">Details</a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>RZV002</td>
+                        <td>Standard Room</td>
+                        <td>20.12.2026</td>
+                        <td>23.12.2026</td>
+                        <td>6,000 TL</td>
+                        <td><span class="status-pending">Pending</span></td>
+                        <td>
+                            <a href="#" class="btn btn-outline-dark btn-sm">Details</a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</main>

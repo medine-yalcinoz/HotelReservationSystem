@@ -1,0 +1,573 @@
+﻿nav {
+    background-color: #071c32;
+}
+
+.navbar-brand img {
+    height: 60px;
+    width: anav {
+    background-color: #071c32;
+}
+
+.navbar-brand img {
+    height: 60px;
+    width: auto;
+}
+.navbar {
+    background-color: #071c32;
+    padding: 15px 0;
+}
+
+.navbar-brand img {
+    height: 60px;
+    width: auto;
+}
+
+.navbar-nav {
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+}
+
+.navbar .nav-link {
+    color: #e4bd70;
+    padding: 10px;
+    margin: 5px;
+}
+
+    .navbar .nav-link:hover {
+        color: white;
+    }
+
+.navbar .login-link {
+    color: #e4bd70;
+    border: 1px solid #e4bd70;
+    padding: 8px 18px;
+}
+
+.navbar .register-link {
+    background-color: #e4bd70;
+    color: #071c32;
+    border: 1px solid #e4bd70;
+    padding: 8px 18px;
+}
+.hotel-banner {
+    position: relative;
+    text-align: center;
+}
+
+.hotel-banner img {
+    width: 100%;
+
+}
+
+.hotel-text {
+    position: absolute;
+    bottom: 8%;
+    left: 8%;
+    color: white;
+    text-align: left;
+}uto;
+}
+
+.navbar {
+    background-color: #071c32;
+    padding: 15px 0;
+}
+
+.navbar-brand img {
+    height: 60px;
+    width: auto;
+}
+
+.navbar-nav {
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+}
+
+.navbar .nav-link {
+    color: #e4bd70;
+    padding: 10px;
+    margin: 5px;
+}
+
+    .navbar .nav-link:hover {
+        color: white;
+    }
+
+.navbar .login-link {
+    color: #e4bd70;
+    border: 1px solid #e4bd70;
+    padding: 8px 18px;
+}
+
+.navbar .register-link {
+    background-color: #e4bd70;
+    color: #071c32;
+    border: 1px solid #e4bd70;
+    padding: 8px 18px;
+}
+
+.hotel-banner {
+    position: relative;
+    text-align: center;
+}
+
+    .hotel-banner img {
+        width: 100%;
+    }
+
+.hotel-text {
+    position: absolute;
+    bottom: 8%;
+    left: 8%;
+    color: white;
+    text-align: left;
+}
+
+/* MÜŞTERİ PANELİ */
+
+.dashboard-sidebar {
+    background-color: #071c32;
+    color: #e4bd70;
+    padding: 25px;
+    border-radius: 10px;
+    min-height: 450px;
+}
+
+.dashboard-sidebar h3 {
+    color: #e4bd70;
+    margin-bottom: 5px;
+}
+
+.dashboard-sidebar p {
+    color: #ffffff;
+    margin-bottom: 25px;
+}
+
+.dashboard-sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.dashboard-sidebar li {
+    margin-bottom: 18px;
+}
+
+.dashboard-sidebar a {
+    color: #e4bd70;
+    text-decoration: none;
+    display: block;
+    padding: 8px;
+}
+
+.dashboard-sidebar a:hover {
+    background-color: #173653;
+    color: #ffffff;
+    border-radius: 5px;
+}
+
+.dashboard-content {
+    background-color: #f8f5ef;
+    padding: 30px;
+    border-radius: 10px;
+    min-height: 450px;
+}
+
+.dashboard-card {
+    background-color: #ffffff;
+    border: 1px solid #e4bd70;
+    border-radius: 10px;
+    padding: 25px;
+    height: 100%;
+}
+
+    .dashboard-card h5 {
+        color: #373431;
+    }
+
+    .dashboard-card h2 {
+        color: #071c32;
+        margin-top: 15px;
+    }
+
+.quick-actions h4 {
+    color: #071c32;
+    margin-bottom: 15px;
+}
+
+.quick-actions a {
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+
+/* MOBİL GÖRÜNÜM */
+
+@media (max-width: 767px) {
+    .dashboard-sidebar {
+        min-height: auto;
+        margin-bottom: 20px;
+    }
+
+    .dashboard-content {
+        padding: 20px;
+    }
+}
+
+/* REZERVASYONLARIM SAYFASI */
+
+.reservation-title {
+    color: #071c32;
+    margin-bottom: 10px;
+}
+
+.reservation-description {
+    color: #666666;
+    margin-bottom: 30px;
+}
+
+.reservation-table {
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 25px;
+}
+
+.reservations-table thead {
+    background-color: #071c32;
+    color: #e4bd70;
+}
+
+.reservations-table th,
+.reservations-table td {
+    padding: 16px;
+    vertical-align: middle;
+}
+
+.status-approved {
+    background-color: #d1e7dd;
+    color: #0f5132;
+    padding: 6px 12px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+.status-pending {
+    background-color: #fff3cd;
+    color: #856404;
+    padding: 6px 12px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+@media (max-width: 767px) {
+    .reservations-table th,
+    .reservations-table td {
+        padding: 10px;
+        white-space: nowrap;
+    }
+}
+
+
+/* REZERVASYON OLUŞTURMA SAYFASI */
+
+.reservation-title {
+    color: #071c32;
+    margin-bottom: 10px;
+}
+
+.reservation-description {
+    color: #666666;
+    margin-bottom: 25px;
+}
+
+.reservation-form {
+    background-color: #f8f5ef;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+    .reservation-form .form-label {
+        color: #071c32;
+        font-weight: 600;
+    }
+
+    .reservation-form .form-control,
+    .reservation-form .form-select {
+        border: 1px solid #d5c39d;
+        padding: 10px;
+    }
+
+.reservation-summary {
+    background-color: #ffffff;
+    border-left: 4px solid #e4bd70;
+    padding: 20px;
+    margin-top: 25px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+    .reservation-summary h4 {
+        color: #071c32;
+        margin-bottom: 15px;
+    }
+
+.reservation-button {
+    padding: 10px 25px;
+    font-weight: 600;
+}
+
+@media (max-width: 767px) {
+    .reservation-form {
+        padding: 20px;
+    }
+}
+
+
+/* MÜŞTERİ PROFİL SAYFASI */
+
+.profile-title {
+    color: #071c32;
+    margin-bottom: 10px;
+}
+
+.profile-description {
+    color: #666666;
+    margin-bottom: 25px;
+}
+
+.profile-card {
+    background-color: #f8f5ef;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.profile-heading {
+    border-bottom: 1px solid #d5c39d;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+}
+
+    .profile-heading h4 {
+        color: #071c32;
+    }
+
+    .profile-heading p {
+        color: #666666;
+        margin-bottom: 0;
+    }
+
+.profile-card .form-label {
+    color: #071c32;
+    font-weight: 600;
+}
+
+.profile-card .form-control {
+    border: 1px solid #d5c39d;
+    padding: 10px;
+}
+
+    .profile-card .form-control:read-only {
+        background-color: #ffffff;
+    }
+
+@media (max-width: 767px) {
+    .profile-card {
+        padding: 20px;
+    }
+}
+
+
+/* OUR ROOMS PAGE */
+
+.rooms-page {
+    background-color: #F1E8D8;
+    min-height: 100vh;
+    padding-bottom: 60px;
+}
+
+.rooms-header {
+    background-color: #071c32;
+    color: #ffffff;
+    padding: 65px 20px;
+}
+
+.rooms-subtitle {
+    color: #e4bd70;
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.rooms-header h1 {
+    font-size: 42px;
+    margin: 15px 0;
+    font-weight: 600;
+}
+
+.rooms-header p {
+    color: #e5e5e5;
+    font-size: 16px;
+}
+
+.rooms-section {
+    padding-top: 55px;
+}
+
+.room-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: #ffffff;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+    .room-card:hover {
+        transform: translateY(-6px);
+    }
+
+.room-image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.room-card .card-body {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.room-card .card-title {
+    color: #071c32;
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.room-description {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.7;
+    min-height: 48px;
+}
+
+.room-features {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0 25px;
+}
+
+    .room-features li {
+        padding: 7px 0;
+        color: #555555;
+        border-bottom: 1px solid #eeeeee;
+        font-size: 14px;
+    }
+
+.room-footer {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.room-price {
+    color: #071c32;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.room-button {
+    background-color: #071c32;
+    color: #ffffff;
+    border: 1px solid #071c32;
+    padding: 10px 20px;
+    transition: 0.3s;
+}
+
+    .room-button:hover {
+        background-color: #e4bd70;
+        color: #071c32;
+        border-color: #e4bd70;
+    }
+
+@media (max-width: 768px) {
+
+    .rooms-header h1 {
+        font-size: 30px;
+    }
+
+    .rooms-section {
+        padding-top: 30px;
+    }
+
+    .room-image {
+        height: 230px;
+    }
+}
+
+
+
+/* ABOUT US AND CONTACT */
+
+.simple-header {
+    background-color: #071c32;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+    .simple-header h1 {
+        font-size: 36px;
+    }
+
+    .simple-header p {
+        color: #e4bd70;
+    }
+
+.about-content,
+.contact-content {
+    background-color: #F1E8D8;
+    padding-top: 45px;
+    padding-bottom: 55px;
+}
+
+.about-content {
+    text-align: center;
+    max-width: 850px;
+}
+
+    .about-content h2,
+    .contact-content h2 {
+        color: #071c32;
+        margin-bottom: 20px;
+    }
+
+    .about-content p,
+    .contact-content p {
+        color: #555;
+        line-height: 1.8;
+    }
+
+.contact-content .row {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.hotel-button {
+    background-color: #071c32;
+    color: white;
+    padding: 10px 22px;
+}
+
+    .hotel-button:hover {
+        background-color: #e4bd70;
+        color: #071c32;
+    }
