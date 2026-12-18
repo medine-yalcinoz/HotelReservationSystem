@@ -1,0 +1,60 @@
+﻿@{
+    ViewBag.Title = "Add New Reservation";
+}
+
+<main>
+    <div class="container mt-5">
+        <div class="card shadow-sm p-4">
+            <h2 class="mb-4">Add New Reservation</h2>
+
+            <div class="mb-3">
+                <label for="customer" class="form-label">Customer</label>
+                <select id="customer" class="form-select" required>
+                    <option value="" selected disabled>Select Customer</option>
+                    <option>John Smith</option>
+                    <option>Emma Wilson</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label for="room" class="form-label">Room Number</label>
+                <select id="room" class="form-select" required>
+                    <option value="" selected disabled>Select Room</option>
+                    <option>101</option>
+                    <option>102</option>
+                    <option>103</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label for="checkIn" class="form-label">Check-In Date</label>
+                <input type="date" id="checkIn" class="form-control" required>
+            </div>
+
+            <div class="mb-3">
+                <label for="checkOut" class="form-label">Check-Out Date</label>
+                <input type="date" id="checkOut" class="form-control" required>
+            </div>
+
+            <div class="mb-3">
+                <label for="totalPrice" class="form-label">Total Price</label>
+                <input type="number" id="totalPrice" class="form-control" placeholder="Enter total price" min="0" required>
+            </div>
+
+            <div class="mb-3">
+                <label for="status" class="form-label">Status</label>
+                <select id="status" class="form-select" required>
+                    <option>Pending</option>
+                    <option>Confirmed</option>
+                    <option>Cancelled</option>
+                    <option>Completed</option>
+                </select>
+            </div>
+
+            <div>
+                <button type="button" class="btn btn-primary">Save Reservation</button>
+                <a href="/Admin/Reservations" class="btn btn-secondary">Cancel</a>
+            </div>
+        </div>
+    </div>
+</main>

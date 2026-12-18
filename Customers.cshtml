@@ -1,0 +1,49 @@
+﻿@{
+    ViewBag.Title = "Customer Management";
+}
+
+<main>
+    <div class="container mt-5">
+
+        <h2 class="mb-4">Customer Management</h2>
+
+        <a href="/Admin/AddCustomer" class="btn btn-primary mb-3">Add New Customer</a>
+
+        <div class="table-responsive">
+            <table class="table table-bordered table-striped">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Customer ID</th>
+                        <th>Full Name</th>
+                        <th>Phone Number</th>
+                        <th>Email</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>John Smith</td>
+                        <td>05551234567</td>
+                        <td>john@example.com</td>
+                        <td>
+                            <a href="/Admin/EditCustomer" class="btn btn-sm btn-warning">Edit</a>
+                            <a href="/Admin/DeleteCustomer" class="btn btn-sm btn-danger">Delete</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Emma Wilson</td>
+                        <td>05559876543</td>
+                        <td>emma@example.com</td>
+                        <td>
+                            <a href="/Admin/EditCustomer" class="btn btn-sm btn-warning">Edit</a>
+                            <a href="/Admin/DeleteCustomer" class="btn btn-sm btn-danger">Delete</a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+</main>
